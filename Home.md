@@ -13,12 +13,12 @@ The score of a game is defined as the product of:
 # Rankings
 
 Here are rankings based on the Wilson score:
-- [with popularity assessed by the number of reviews](Wilson-Reviews.md),
-- [with popularity assessed by the number of owners](Wilson-Owners.md).
+- [with popularity assessed by the number of reviews](Wilson-Reviews),
+- [with popularity assessed by the number of owners](Wilson-Owners).
 
 Here are rankings based on the Bayesian average score:
-- [with popularity assessed by the number of reviews](Bayesian-Reviews.md),
-- [with popularity assessed by the number of owners](Bayesian-Owners.md).
+- [with popularity assessed by the number of reviews](Bayesian-Reviews),
+- [with popularity assessed by the number of owners](Bayesian-Owners).
 
 # References
 
