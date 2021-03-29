@@ -23,8 +23,8 @@ Here are rankings based on the Bayesian average score:
 # Rankings on March 29, 2021
 
 Here are rankings with popularity assessed by the number of reviews:
-- [based on the Wilson score](Wilson-Reviews-20210329)
-- [based on the Bayesian average score](Bayesian-Reviews-20210329)
+- [based on the Wilson score](Wilson-Reviews-20210329),
+- [based on the Bayesian average score](Bayesian-Reviews-20210329).
 
 # References
 
